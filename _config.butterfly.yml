@@ -1,0 +1,128 @@
+# Butterfly Theme Configuration
+# Docs: https://butterfly.js.org/
+
+# Navigation
+nav:
+  logo:
+  display_title: true
+  fixed: false
+
+# Menu
+menu:
+  首页: / || fas fa-home
+  归档: /archives/ || fas fa-archive
+  标签: /tags/ || fas fa-tags
+  分类: /categories/ || fas fa-folder-open
+  关于: /about/ || fas fa-heart
+
+# Code Blocks
+highlight_theme: mac light
+highlight_copy: true
+highlight_lang: true
+highlight_shrink: false
+highlight_height_limit: 300
+code_word_wrap: true
+
+# Social Links (placeholder - no real accounts)
+social:
+  fab fa-github: https://github.com/ai-ok-top || Github
+
+# Image (use placeholder)
+index_img: false
+default_top_img: false
+archive_img:
+tag_img:
+category_img:
+
+# Cover
+cover:
+  index_enable: true
+  aside_enable: true
+  archives_enable: true
+  position: both
+  default_cover:
+
+# Aside
+aside:
+  enable: true
+  hide: false
+  button: true
+  mobile: true
+  position: right
+  display:
+    archive: true
+    tag: true
+    category: true
+  card_author:
+    enable: true
+    description: AI、Java、开发工具深度技术分享
+  card_announcement:
+    enable: true
+    content: 欢迎来到 AI-OK 技术博客，这里有 AI 深度解析、工具实战和 Java 技术干货。
+  card_recent_post:
+    enable: true
+    limit: 5
+  card_categories:
+    enable: true
+    limit: 8
+  card_tags:
+    enable: true
+    limit: 20
+  card_archives:
+    enable: true
+    limit: 6
+  card_webinfo:
+    enable: true
+    post_count: true
+    last_push_date: true
+
+# Bottom
+footer:
+  owner:
+    enable: true
+    since: 2026
+  custom_text:
+  copyright: true
+
+# Analysis (disabled - no real accounts)
+# google_analytics:
+# baidu_analytics:
+
+# Search
+local_search:
+  enable: true
+
+# Math (for technical articles)
+mathjax:
+  enable: true
+  per_page: false
+
+# Wordcount
+wordcount:
+  enable: true
+  post_wordcount: true
+  min2read: true
+  total_wordcount: true
+
+# Beautify
+beautify:
+  enable: true
+  field: post
+  title-prefix-icon: '\f0c1'
+  title-prefix-icon-color: '#F47466'
+
+# Font
+font:
+  global-font-size:
+  code-font-size:
+  font-family:
+  code-font-family:
+
+# Preloader
+preloader: true
+
+# Anchor
+anchor:
+  button:
+    enable: true
+  auto_update: true

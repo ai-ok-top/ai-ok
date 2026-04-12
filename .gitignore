@@ -1,0 +1,8 @@
+node_modules/
+public/
+db.json
+*.log
+.deploy*/
+.DS_Store
+Thumbs.db
+pnpm-lock.yaml

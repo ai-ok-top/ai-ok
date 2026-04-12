@@ -2,7 +2,7 @@
 title: "Java 虚拟线程迁移实战：从阻塞 I/O 到轻量级并发的避坑指南"
 date: 2026-04-12
 tags: [Java, 虚拟线程, Spring Boot, 并发, JVM, Java21]
-categories: [Java]
+categories: [Java技术]
 description: "深度解析 Java 21 虚拟线程迁移的真实陷阱：synchronized 钉扎、ThreadLocal 泄漏、Spring 兼容性问题，以及用 JFR 诊断的完整方法。"
 ---
 

@@ -2,7 +2,7 @@
 title: "MCP 协议深度解析——为 AI 工作流构建自定义工具服务器"
 date: 2026-04-12
 tags: [MCP, Model Context Protocol, AI工具集成, MCP Server开发, AI工作流]
-categories: [AI]
+categories: [AI工具实战]
 description: "跳过入门，直接讲如何从零搭建生产可用的 MCP Server：协议细节、Streamable HTTP vs SSE 传输层选型、token 预算管理、与 CI/CD 集成的真实踩坑记录。"
 ---
 

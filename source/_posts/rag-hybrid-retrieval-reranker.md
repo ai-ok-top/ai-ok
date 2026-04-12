@@ -2,7 +2,7 @@
 title: "RAG 进阶：混合检索 + 重排序，彻底解决生产环境检索失效"
 date: 2026-04-12
 tags: [RAG, LLM, 向量检索, 混合检索, Reranker, RAGAS]
-categories: [AI]
+categories: [AI深度解析]
 description: "从基础 RAG 的失败模式出发，系统讲解 Dense+Sparse 混合检索、Reranker 选型部署、RAGAS 评估框架，提供可量化的优化路径。"
 ---
 

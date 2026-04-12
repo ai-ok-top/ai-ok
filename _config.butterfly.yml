@@ -62,10 +62,10 @@ avatar:
 disable_top_img: false
 
 # If the banner of page not setting, it will show the default_top_img
-default_top_img: /img/banner.png
+default_top_img: https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1920&q=80
 
 # The banner image of index page
-index_img: /img/banner.png
+index_img: https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1920&q=80
 
 # The banner image of archive page
 archive_img:
@@ -87,12 +87,17 @@ category_img:
 category_per_img:
 
 # The background image of footer
-footer_img: /img/banner.png
+footer_img: https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1920&q=80
 
 # Website Background
 # Can set it to color, image URL or an array containing colors and/or image URLs
 # If an array is provided, a random background will be selected from the array on each load
-background: url(/img/bg.png)
+background:
+  - url(https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1920&q=80)
+  - url(https://images.unsplash.com/photo-1507400492013-162706c8c05e?w=1920&q=80)
+  - url(https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1920&q=80)
+  - url(https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1920&q=80)
+  - url(https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1920&q=80)
 
 cover:
   # Disable the cover or not
@@ -101,7 +106,11 @@ cover:
   archives_enable: true
   # When cover is not set, the default cover is displayed
   default_cover:
-    - /img/default-cover.png
+    - https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800&q=80
+    - https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800&q=80
+    - https://images.unsplash.com/photo-1507400492013-162706c8c05e?w=800&q=80
+    - https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&q=80
+    - https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80
 
 # Replace Broken Images
 error_img:
@@ -932,9 +941,9 @@ abcjs:
 # Mermaid
 # https://github.com/mermaid-js/mermaid
 mermaid:
-  enable: false
+  enable: true
   # Write Mermaid diagrams using code blocks
-  code_write: false
+  code_write: true
   # built-in themes: default / forest / dark / neutral
   theme:
     light: default

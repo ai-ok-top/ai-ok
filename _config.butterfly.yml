@@ -93,11 +93,11 @@ footer_img: /img/top-banner.jpg
 # Can set it to color, image URL or an array containing colors and/or image URLs
 # If an array is provided, a random background will be selected from the array on each load
 background:
-  - url(/img/bg-1.jpg)
-  - url(/img/bg-2.jpg)
-  - url(/img/bg-3.jpg)
-  - url(/img/index-banner.jpg)
-  - url(/img/top-banner.jpg)
+  - /img/bg-1.jpg
+  - /img/bg-2.jpg
+  - /img/bg-3.jpg
+  - /img/index-banner.jpg
+  - /img/top-banner.jpg
 
 cover:
   # Disable the cover or not

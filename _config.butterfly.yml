@@ -258,7 +258,7 @@ footer:
   nav:
   owner:
     enable: true
-    since: 2025
+    since: 2026
   # Copyright of theme and framework
   copyright:
     enable: true
@@ -288,10 +288,10 @@ aside:
       enable: true
       icon: fab fa-github
       text: Follow Me
-      link: https://github.com/xxxxxx
+      link: https://github.com/ai-ok-top
   card_announcement:
     enable: true
-    content: This is my Blog
+    content: 欢迎来到 AI-OK 技术博客，专注 AI 深度解析、工具实战和 Java 技术分享。
   card_recent_post:
     enable: true
     # If set 0 will show all
